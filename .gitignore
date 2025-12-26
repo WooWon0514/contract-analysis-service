@@ -1,0 +1,21 @@
+# Build files
+/build/
+/out/
+/target/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+.vscode/
+
+# Gradle files
+.gradle/
+build/
+
+# Log files
+*.log
+
+# Sensitive information - VERY IMPORTANT!
+application.properties
+application-local.yml
